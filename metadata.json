@@ -1,0 +1,6 @@
+{
+  "name": "MediAlert",
+  "description": "Alertas locales para toma de medicamentos con alarma visual, sonido, vibración y linterna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
